@@ -1,0 +1,28 @@
+name: BMSBattlePass
+version: 2.1.2-XP-price
+main: bms.battlepass.BMSBattlePass
+api-version: '1.21'
+depend:
+- PlaceholderAPI
+- PixelProfiler
+- CustomCrops
+- LuckPerms
+- CustomFishing
+- ItemsAdder
+- AnotherLevelBattlePass
+commands:
+  bmsbp:
+    description: BMS Battle Pass delivery and purchases
+  bpchoices:
+    description: Choose unlocked Battle Pass rewards
+permissions:
+  bms.battlepass.admin:
+    default: op
+  bms.battlepass.ultimate:
+    default: false
+softdepend:
+- MCPets
+- HMCCosmetics
+- BMSNameTags
+- LPC-Pro
+- PyroFishingPro

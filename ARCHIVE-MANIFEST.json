@@ -1,0 +1,70 @@
+{
+  "name": "BMSBattlePass",
+  "repo": "BMSBattlePass",
+  "version": "2.1.2-XP-price",
+  "live": true,
+  "artifact": "artifacts/BMSBattlePass.jar",
+  "sha256": "c098c02d5afbc71439a77e5c53d2b1d8c144153de471684f5aa204634cba64ea",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/battlepass/BMSBattlePass",
+      "source": "G:\\CodexWork\\battlepass-XP-price-2p5-taka-20261203\\src\\BMSBattlePass.java",
+      "sha256": "a23fce694b436180a1dd1171808cc445dbc5150105e5a7bf57789810b86f2e5c",
+      "alternatives": [
+        "G:\\CodexWork\\battlepass-weekly-choices-20261202\\src\\BMSBattlePass.java",
+        "G:\\CodexWork\\battlepass-ultimate-price-20261203\\src\\BMSBattlePass.java",
+        "G:\\CodexWork\\battlepass-full-season-35000-20261203\\src\\BMSBattlePass.java",
+        "G:\\CodexWork\\battlepass-low-XP-20261202\\BMSBattlePass.java",
+        "G:\\CodexWork\\battlepass-new-20261202\\src\\BMSBattlePass.java"
+      ]
+    },
+    {
+      "class": "bms/battlepass/BPExpansion",
+      "source": "G:\\CodexWork\\battlepass-XP-price-2p5-taka-20261203\\src\\BPExpansion.java",
+      "sha256": "0bbd8b31c2abcc4a6ff15785c279e1d3ca90ec251105728710c6967116108175",
+      "alternatives": [
+        "G:\\CodexWork\\battlepass-weekly-choices-20261202\\src\\BPExpansion.java",
+        "G:\\CodexWork\\battlepass-ultimate-price-20261203\\src\\BPExpansion.java",
+        "G:\\CodexWork\\battlepass-full-season-35000-20261203\\src\\BPExpansion.java"
+      ]
+    },
+    {
+      "class": "bms/battlepass/EarnedXP",
+      "source": "G:\\CodexWork\\battlepass-XP-price-2p5-taka-20261203\\src\\EarnedXP.java",
+      "sha256": "49095f2fc619f9bcf22f51e7802f6e420d5a0ba9c8b9041a619a15d115ad79e0",
+      "alternatives": [
+        "G:\\CodexWork\\battlepass-weekly-choices-20261202\\src\\EarnedXP.java",
+        "G:\\CodexWork\\battlepass-full-season-35000-20261203\\src\\EarnedXP.java",
+        "G:\\CodexWork\\battlepass-ultimate-price-20261203\\src\\EarnedXP.java"
+      ]
+    },
+    {
+      "class": "bms/battlepass/PassCalendar",
+      "source": "G:\\CodexWork\\battlepass-ultimate-price-20261203\\src\\PassCalendar.java",
+      "sha256": "b9e324c4b5b492df8287e331ff7742a8c91b6eb0e60825496d79461027136caa",
+      "alternatives": [
+        "G:\\CodexWork\\battlepass-XP-price-2p5-taka-20261203\\src\\PassCalendar.java",
+        "G:\\CodexWork\\battlepass-full-season-35000-20261203\\src\\PassCalendar.java",
+        "G:\\CodexWork\\battlepass-weekly-choices-20261202\\src\\PassCalendar.java"
+      ]
+    },
+    {
+      "class": "bms/battlepass/RewardChoices",
+      "source": "G:\\CodexWork\\battlepass-full-season-35000-20261203\\src\\RewardChoices.java",
+      "sha256": "98061b1f55b88b9e1877f72452236adea8686d672a95b0a40df8a1abe056766b",
+      "alternatives": [
+        "G:\\CodexWork\\battlepass-ultimate-price-20261203\\src\\RewardChoices.java",
+        "G:\\CodexWork\\battlepass-weekly-choices-20261202\\src\\RewardChoices.java",
+        "G:\\CodexWork\\battlepass-XP-price-2p5-taka-20261203\\src\\RewardChoices.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\battlepass-weekly-choices-20261202\\after\\plugins\\BMSBattlePass.jar",
+    "G:\\CodexWork\\battlepass-XP-price-2p5-taka-20261203\\after\\plugins\\BMSBattlePass.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

@@ -1,0 +1,184 @@
+season-id: season-2026-12
+mining:
+  vanilla:
+    COAL_ORE: 2
+    DEEPSLATE_COAL_ORE: 2
+    COPPER_ORE: 2
+    DEEPSLATE_COPPER_ORE: 2
+    REDSTONE_ORE: 2
+    DEEPSLATE_REDSTONE_ORE: 2
+    IRON_ORE: 4
+    DEEPSLATE_IRON_ORE: 4
+    LAPIS_ORE: 4
+    DEEPSLATE_LAPIS_ORE: 4
+    GOLD_ORE: 7
+    DEEPSLATE_GOLD_ORE: 7
+    EMERALD_ORE: 8
+    DEEPSLATE_EMERALD_ORE: 8
+    DIAMOND_ORE: 16
+    DEEPSLATE_DIAMOND_ORE: 16
+    NETHER_GOLD_ORE: 2
+    NETHER_QUARTZ_ORE: 2
+    ANCIENT_DEBRIS: 24
+  custom:
+    bms_minerals/mythril_ore: 20
+    bms_minerals/mythril_ore_deepslate: 20
+    bms_minerals/silver_ore: 24
+    bms_minerals/silver_ore_deepslate: 24
+    bms_minerals/malachite_ore: 30
+    bms_minerals/malachite_ore_deepslate: 30
+  enabled: true
+farming:
+  vanilla-crops:
+  - WHEAT
+  - CARROTS
+  - POTATOES
+  - BEETROOTS
+  - NETHER_WART
+  vanilla-xp: 0
+  custom-xp: 4
+  max-xp-per-minute: 80
+fishing:
+  normal-xp: 6
+  custom-xp: 10
+  custom-fish-loot-ids:
+  - rubbish
+  - rainbow_fish
+  - tuna_fish
+  - tuna_fish_silver_star
+  - tuna_fish_golden_star
+  - pike_fish
+  - pike_fish_silver_star
+  - pike_fish_golden_star
+  - gold_fish
+  - gold_fish_silver_star
+  - gold_fish_golden_star
+  - perch_fish
+  - perch_fish_silver_star
+  - perch_fish_golden_star
+  - mullet_fish
+  - mullet_fish_silver_star
+  - mullet_fish_golden_star
+  - sardine_fish
+  - sardine_fish_silver_star
+  - sardine_fish_golden_star
+  - carp_fish
+  - carp_fish_silver_star
+  - carp_fish_golden_star
+  - cat_fish
+  - cat_fish_silver_star
+  - cat_fish_golden_star
+  - octopus
+  - octopus_silver_star
+  - octopus_golden_star
+  - sunfish
+  - sunfish_silver_star
+  - sunfish_golden_star
+  - red_snapper_fish
+  - red_snapper_fish_silver_star
+  - red_snapper_fish_golden_star
+  - salmon_void_fish
+  - salmon_void_fish_silver_star
+  - salmon_void_fish_golden_star
+  - woodskip_fish
+  - woodskip_fish_silver_star
+  - woodskip_fish_golden_star
+  - sturgeon_fish
+  - sturgeon_fish_silver_star
+  - sturgeon_fish_golden_star
+  - blue_jellyfish
+  - blue_jellyfish_silver_star
+  - blue_jellyfish_golden_star
+  - pink_jellyfish
+  - pink_jellyfish_silver_star
+  - pink_jellyfish_golden_star
+reward-season-id: season-2026
+pass:
+  start: '2026-12-01T18:00:00Z'
+  end: '2099-01-01T00:00:00Z'
+  auto-advance: false
+  active-file: battlepass.yml
+  progress-table: battlepass
+  mode: SEASON
+xp-limit:
+  mode: WEEKLY
+  weekly: 35000
+  daily: 8500
+  timezone: Asia/Dhaka
+  week-start: MONDAY
+earned-sources:
+  mobs: true
+  playtime: true
+choice-rewards:
+  Free - Gradient Name Colour:
+    enabled: true
+    level: 90
+    premium-required: false
+    entries:
+      Choose one:
+        categories:
+        - NAME_COLOR
+        count: 1
+        max-price-shards: ALL
+        ownership: SEASON
+        gradient-only: true
+  Free - Name Tag:
+    enabled: true
+    level: 100
+    premium-required: false
+    entries:
+      Choose one:
+        categories:
+        - NAME_TAG
+        count: 1
+        max-price-shards: ALL
+        ownership: SEASON
+        gradient-only: false
+  Premium - Cosmetic:
+    enabled: true
+    level: 90
+    premium-required: true
+    entries:
+      Choose one:
+        categories:
+        - COSMETIC
+        count: 1
+        max-price-shards: 400
+        ownership: SEASON
+        gradient-only: false
+  Premium - Pet or Mount:
+    enabled: true
+    level: 100
+    premium-required: true
+    entries:
+      Choose one:
+        categories:
+        - PET
+        - MOUNT
+        count: 1
+        max-price-shards: 400
+        ownership: SEASON
+        gradient-only: false
+  Example - Combined Choices:
+    enabled: false
+    level: 75
+    premium-required: true
+    entries:
+      first:
+        categories:
+        - COSMETIC
+        - NAME_TAG
+        count: 1
+        max-price-shards: 300
+        ownership: PASS_END
+      second:
+        categories:
+        - PET
+        - MOUNT
+        - NAME_COLOR
+        count: 2
+        max-price-shards: ALL
+        ownership: SEASON
+prices:
+  ultimate-shards: 1000
+  level-up-shards-per-100-xp: 5
